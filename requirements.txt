@@ -1,0 +1,7 @@
+# Install PyTorch for your device first if you want a particular CUDA wheel.
+torch>=2.6,<3
+safetensors>=0.5
+numpy>=2.0,<3
+scipy>=1.13,<2
+tifffile>=2024.6.18
+Pillow>=10

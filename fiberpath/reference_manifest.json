@@ -1,0 +1,24 @@
+{
+  "commit": "521da2e0150349d3cbff46c549b5cec9ed479a37",
+  "path": "vesuvius/src/vesuvius/fiber_spline_generator/",
+  "sha256": {
+    "cleanup.py": "a5d732dd512bedf3d1ee155167973af1877a0c42d4d96c095bd441e8a475a1dd",
+    "predict.py": "3f0f7e66c332739743bc1a2eb4b94477ad56debd4ce187228152aade26552c5b",
+    "splines.py": "eb642e8ff2b16d5858a6ed9c2c25a85193fdb33b3068e7cb510e3078e869c12c",
+    "extend/candidates.py": "cb6dedb7e6659f5ebab2cb71d4d6154b93d44f563b435beea85932bb23aba301",
+    "extend/catalog.py": "5310073ba5db29aff3791740cec07702a2695a4978f0bf620ce0f12e6c7838dc",
+    "extend/continuation.py": "53e209120ec1862d37177d69c9fb94682b5e837f124f461cd0f3e236248fee11",
+    "extend/ct_support.py": "b53b1135a678e679681c885f3b41b70db267a8793b12ee7f27b04329cf7e1c30",
+    "extend/endpoints.py": "4af38f8d50a0c33363832cf2a88281fc246c9b2b80e2e7a6c55a9da87d55c81b",
+    "extend/expander.py": "b575b5d7733829ecd948dbfd7c588884c6cec41fe1734736401403b9adb6bc19",
+    "extend/gap_model.py": "d3c99b2db4ffb6e295f8eab4adc18c7953779d4b8504b267d0afcec15edbee6f",
+    "extend/overlap.py": "a05068f66c9b5c28fcf45a4bd126106ba763a8c96f6c41bae3f7fa8bb4fcb277",
+    "extend/stitch.py": "ddd4cfd9a1c2838c4133b932a7f3091231fa18cfa4299393198c411ea96698d5",
+    "extend/gap_model.pt": "6585182d2c4f609cc97941685f4a34d74918bdc5a4e18d3d9b69dcda6643f234"
+  },
+  "model": "e189af7507d16d85d510c372e33d798fc509bb59",
+  "pr3170": {
+    "url": "https://raw.githubusercontent.com/silvermanr3578/villa/d6d12aa07b4a8d2de619c44ba5ef4ceea87f0f73/vesuvius/src/vesuvius/fiber_spline_generator/extend/gap_model.pt",
+    "sha256": "e22082d92a649460607d6aa4dac263a0a29a84719907af58e7a68fdbbf150e44"
+  }
+}

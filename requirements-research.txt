@@ -1,0 +1,12 @@
+-r requirements.txt
+# Optional pyramidal CT, annotated TIFFs, reports, tests and AFV.
+zarr>=2.18.4,<3
+numcodecs>=0.13,<0.16
+Deprecated>=1.2.18
+imagecodecs>=2024.6.1
+pandas>=2.2
+dynamic-network-architectures==0.4.5
+numba>=0.60
+scikit-image>=0.24
+pytest>=8
+matplotlib>=3.9

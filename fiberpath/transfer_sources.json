@@ -1,0 +1,290 @@
+[
+ {
+  "id": "PHerc0139_02",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260904T150641132_000002.json",
+  "bytes": 247745,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_03",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260904T151437210_000003.json",
+  "bytes": 686332,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_04",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260904T154829338_000004.json",
+  "bytes": 821141,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_05",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260908T175202273_000007.json",
+  "bytes": 1000218,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_06",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260908T175525681_000008.json",
+  "bytes": 187648,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_07",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260908T181948490_000009.json",
+  "bytes": 255167,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_08",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260908T183037043_000010.json",
+  "bytes": 107358,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_09",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260909T102943937_000012.json",
+  "bytes": 1070075,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_10",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260912T042234196_000013.json",
+  "bytes": 222829,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_11",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260912T042525225_000014.json",
+  "bytes": 112454,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_12",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260914T023350780_000015.json",
+  "bytes": 384902,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_13",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260914T023350780_000016.json",
+  "bytes": 71886,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_14",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260915T165116001_000017.json",
+  "bytes": 1029205,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_15",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260915T165116001_000018.json",
+  "bytes": 172088,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_16",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260917T020516909_000019.json",
+  "bytes": 568454,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_17",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260917T020516909_000020.json",
+  "bytes": 228909,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_18",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260918T151848698_000021.json",
+  "bytes": 201959,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_19",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260925T145516108_000022.json",
+  "bytes": 197710,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_20",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260925T151814218_000023.json",
+  "bytes": 421828,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_21",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260928T145023900_000024.json",
+  "bytes": 424694,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_22",
+  "fiber": "spiral/PHerc0139/fibers/dj_20260928T145023900_000025.json",
+  "bytes": 287814,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_23",
+  "fiber": "spiral/PHerc0139/fibers/kb_20260826T170537848_000002.json",
+  "bytes": 1027305,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_24",
+  "fiber": "spiral/PHerc0139/fibers/kb_20260826T224509522_000006.json",
+  "bytes": 996828,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc0139_25",
+  "fiber": "spiral/PHerc0139/fibers/kb_20260827T184655310_000012.json",
+  "bytes": 299299,
+  "ct": "PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_02",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260903T195009387_000005.json",
+  "bytes": 225715,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_03",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260903T200017539_000006.json",
+  "bytes": 107440,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_04",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260903T203737924_000007.json",
+  "bytes": 408662,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_05",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260904T014805283_000008.json",
+  "bytes": 942324,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_06",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260904T132430565_000009.json",
+  "bytes": 1140775,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_07",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260904T170549025_000010.json",
+  "bytes": 531041,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_08",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260910T010828193_000011.json",
+  "bytes": 217783,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_09",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260910T011843588_000012.json",
+  "bytes": 749746,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_10",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260910T014308943_000013.json",
+  "bytes": 1372176,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_11",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260910T161255651_000014.json",
+  "bytes": 1217343,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_12",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260910T173559900_000015.json",
+  "bytes": 1283833,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_13",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260911T102620467_000016.json",
+  "bytes": 1394148,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_14",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260911T165156411_000017.json",
+  "bytes": 651126,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_15",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260911T171949388_000018.json",
+  "bytes": 161908,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_16",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260911T172900824_000019.json",
+  "bytes": 266215,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_17",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260911T175443414_000020.json",
+  "bytes": 1006057,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_18",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260914T101513088_000021.json",
+  "bytes": 906116,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_19",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260914T182413635_000022.json",
+  "bytes": 495574,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_20",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260915T182154653_000023.json",
+  "bytes": 1192578,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_21",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260917T150548669_000024.json",
+  "bytes": 386409,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_22",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260917T180426603_000025.json",
+  "bytes": 220946,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_23",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260918T102349771_000026.json",
+  "bytes": 1417571,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_24",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260918T165816877_000027.json",
+  "bytes": 213692,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ },
+ {
+  "id": "PHerc1451_25",
+  "fiber": "spiral/PHerc1451/fibers/dj_20260919T011756689_000028.json",
+  "bytes": 161518,
+  "ct": "PHerc1451/volumes/20260319101107-2.399um-0.2m-78keV-masked.zarr"
+ }
+]

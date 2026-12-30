@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+raw/
+local/
+demo/
+checked/
+fiberpath-selection*.json
+*.vcobj*

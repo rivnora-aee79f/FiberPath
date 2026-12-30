@@ -1,0 +1,98 @@
+{
+  "origin": [
+    2220,
+    804,
+    1321
+  ],
+  "scale": 1.0,
+  "volume_id": "s3-example-only",
+  "tile": "s3_00994_00494_01994_512",
+  "offset_xyz": [
+    226,
+    310,
+    327
+  ],
+  "width": 160,
+  "sources": [
+    {
+      "file": "fragment_01.json",
+      "chain": 1743,
+      "start": 0
+    },
+    {
+      "file": "fragment_02.json",
+      "chain": 512,
+      "start": 0
+    },
+    {
+      "file": "fragment_03.json",
+      "chain": 2048,
+      "start": 0
+    },
+    {
+      "file": "fragment_04.json",
+      "chain": 1631,
+      "start": 0
+    },
+    {
+      "file": "fragment_05.json",
+      "chain": 2982,
+      "start": 0
+    },
+    {
+      "file": "fragment_06.json",
+      "chain": 1117,
+      "start": 0
+    },
+    {
+      "file": "fragment_07.json",
+      "chain": 245,
+      "start": 0
+    },
+    {
+      "file": "fragment_08.json",
+      "chain": 1297,
+      "start": 0
+    },
+    {
+      "file": "fragment_09.json",
+      "chain": 2408,
+      "start": 0
+    },
+    {
+      "file": "fragment_10.json",
+      "chain": 1187,
+      "start": 0
+    },
+    {
+      "file": "fragment_11.json",
+      "chain": 1017,
+      "start": 0
+    },
+    {
+      "file": "fragment_12.json",
+      "chain": 125,
+      "start": 0
+    },
+    {
+      "file": "fragment_13.json",
+      "chain": 605,
+      "start": 0
+    },
+    {
+      "file": "fragment_14.json",
+      "chain": 875,
+      "start": 0
+    },
+    {
+      "file": "fragment_15.json",
+      "chain": 1473,
+      "start": 0
+    },
+    {
+      "file": "fragment_16.json",
+      "chain": 2332,
+      "start": 0
+    }
+  ]
+}

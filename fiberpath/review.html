@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>FiberPath · Local CT review</title>
+<style>
+:root{--ink:#202923;--dim:#626b64;--paper:#f4f3ed;--rule:#d4d8cd;--teal:#116653;--forest:#144b40;--dark:#161d1c;--cyan:#70e9e0;--gold:#ffc065;--salmon:#d75d43}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}button,input{font:inherit;accent-color:var(--teal)}button{padding:.56em .88em;border:1px solid var(--rule);background:#fffefa;color:var(--ink);border-radius:6px;cursor:pointer;font-weight:550}button:hover{background:#eeefe8}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #dd9250;outline-offset:3px}button.action{background:var(--forest);color:white;border-color:var(--forest)}button.action:hover{background:#146956}button.skip{color:#94381f;border-color:#dfb7a6}.wrap{max-width:1420px;margin:auto;padding:0 clamp(14px,3vw,52px)}.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.spread{justify-content:space-between}.mast{padding:18px 0;border-bottom:1px solid var(--rule)}.brand{font-weight:680;letter-spacing:-1px;font-size:24px}.brand svg{vertical-align:middle;margin:-4px 7px 0 0;width:34px}.mono,small,output,kbd{font:12px/1.5 ui-monospace,"SFMono-Regular",Consolas,monospace;font-variant-numeric:tabular-nums}.eyebrow{text-transform:uppercase;font-size:11px;font-weight:650;letter-spacing:1.5px;color:var(--dim)}.meta{color:var(--dim);font-size:14px}.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:32px;padding:25px 0 46px}h1,h2,p{margin:0}h1{font:normal clamp(27px,3vw,39px)/1.08 Georgia,serif;letter-spacing:-1px}h2{font-size:15px}.queue{padding-top:4px}.queue>p{margin:6px 0 16px}nav{display:flex;flex-direction:column;gap:5px;max-height:75vh;overflow:auto;padding:3px}nav button{text-align:left;display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px 12px;background:transparent;border-color:transparent;gap:1px}nav button.active{background:#e1eae3;border-color:#9bb9aa;box-shadow:inset 3px 0 var(--teal)}.tag{font-size:11px;letter-spacing:.4px;color:var(--dim)}.yes{color:var(--teal)}.no{color:#9d3520}.signals{color:var(--dim);font-size:13px}main>header{margin-bottom:15px}.signals strong{color:var(--ink);font-size:16px;font-weight:600}.signals span {display:block}.controls{margin:0 0 13px;gap:16px}label{display:inline-flex;gap:7px;align-items:center;font-size:14px}input[type=range]{width:120px}input[type=checkbox]{width:16px;height:16px;margin:0}output{min-width:26px}.scan{border-radius:10px;background:var(--dark);color:#f4f4ec;overflow:hidden;padding:16px 21px 13px}figure{margin:0;display:grid;grid-template-columns:23px 1fr;align-items:center;gap:10px}figure+figure{margin-top:6px}figcaption{font:13px Georgia;color:#b2beb9}.scan canvas{display:block;width:100%;background:#090c0b;margin:auto;max-height:205px;object-fit:contain}#cross{width:100%;max-height:115px}.legend{font-size:12px;color:#c7d1cd;margin:14px 0 0 33px}.legend i{display:inline-block;width:16px;height:3px;vertical-align:middle;margin-right:6px;border-radius:3px}.buttons{margin:16px 0 12px;padding:0 0 16px;border-bottom:1px solid var(--rule)}.help{font-size:13px;color:#59665d;max-width:95ch}.help p+p{margin-top:7px}kbd{display:inline-block;padding:0 4px;min-width:18px;border-radius:3px;border:1px solid #adb5ab;text-align:center;color:var(--dim);background:#fafaf7}.keys{font-size:12px;margin-top:10px;color:var(--dim)}[hidden]{display:none!important}.marker{color:var(--teal);font-size:13px}#status{min-height:18px}.controls label+label{padding-left:5px}
+@media(max-width:930px){.layout{grid-template-columns:1fr;gap:14px;padding-top:12px}.queue{display:grid;grid-template-columns:1fr auto;align-items:center}.queue>p{margin:0}.queue nav{grid-column:1/-1;flex-direction:row;max-height:none}.queue nav button{min-width:135px}.scan{padding:11px}.mast{padding:12px 0}.brand{font-size:21px}h1{font-size:30px}.signals{font-size:12px}.controls{gap:9px}figure{grid-template-columns:16px 1fr;gap:4px}.legend{margin-left:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast row spread">
+<div class="row"><div class="brand"><svg aria-hidden="true" viewBox="0 0 40 33" fill="none" stroke="#146451" stroke-width="3.6" stroke-linecap="round"><path d="M3 12Q10 3 20 8T37 4M3 21Q10 12 20 17T37 13M3 30Q10 21 20 26T37 22"/></svg>FiberPath</div><span class="eyebrow">Local CT review</span></div>
+<div class="row"><span class="marker" id="progress"></span><button class="action" id="save" disabled>Save selection</button></div>
+</header>
+<div class="layout">
+<aside class="queue">
+<h2 id="qhead">Proposals</h2><p class="meta" id="subset"></p>
+<nav id="nav" aria-label="Select a proposal"></nav>
+</aside>
+<main>
+<header class="row spread"><h1 id="heading">Inspect the trace</h1><div id="signals" class="row signals"></div></header>
+<div class="controls row">
+<label><input type="checkbox" checked id="overlay"> Show paths</label>
+<label id="compareOpt"><input type="checkbox" id="compare"> Compare directions</label>
+<label>Depth <input type="range" min="-4" max="4" value="0" id="depth"><output id="dist">0</output></label>
+<label>Contrast <input type="range" min="60" max="205" value="100" id="contrast"></label>
+<button type="button" id="reset">Reset view</button>
+</div>
+<div class="scan">
+<figure><figcaption>A</figcaption><canvas id="a" aria-label="Longitudinal CT slice A"></canvas></figure>
+<figure><figcaption>B</figcaption><canvas id="b" aria-label="Longitudinal CT slice B"></canvas></figure>
+<figure><figcaption>⊥</figcaption><canvas id="cross" aria-label="Cross sections at five positions on the proposal"></canvas></figure>
+<div class="row legend"><span><i style="background:var(--cyan)"></i>Input</span><span id="keyProposal"><i style="background:var(--gold)"></i>Proposal</span><span hidden id="keyForward"><i style="background:#ffc065"></i>From left →</span><span hidden id="keyReverse"><i style="background:#ff86c6"></i>← From right</span><span>Faint paths lie outside this plane</span></div>
+</div>
+<div id="evidence" class="meta" style="margin:10px 0 0" aria-live="polite"></div>
+<div class="buttons row spread">
+<div id="vote" class="row"><button id="approve" class="action">Approve</button><button class="skip" id="skip">Omit</button><button id="clear">Clear</button><span id="status" class="marker" aria-live="polite"></span></div>
+<div class="row"><button id="prev" aria-label="Previous">←</button><span class="mono" id="where"></span><button id="next" aria-label="Next">→</button></div>
+</div>
+<div class="help">
+<p>A and B show perpendicular CT slices along the chord. Move the depth slider to inspect adjacent slices. The five cross sections stay centered on the proposed path, from start to finish. Zero padding appears black at a crop boundary.</p>
+<p id="instructions"></p>
+<p id="helpCompare">Use <kbd>D</kbd> to compare the two predictions before blending. They continue about 12 voxels into the opposite fragment. Check for divergence on both views, especially at crossings. Arm error is the larger of the two mean distances to the opposing input. Cross sections remain centered on the final proposal.</p>
+</div>
+<div class="keys row"><span><kbd>←</kbd> <kbd>→</kbd> browse</span><span><kbd>O</kbd> paths</span><span id="vkeys"><kbd>A</kbd> approve &nbsp; <kbd>X</kbd> omit</span><span>All data stays on this device</span></div>
+</main></div></div>
+<script>
+"use strict";
+const data=/*CASE_DATA*/null;
+const $=id=>document.getElementById(id);
+const list=data.cases, voting=Boolean(data.plan), decisions=new Map();
+let index=0, show=0, sections, slab;
+const format=(x,d=2)=>Number(x).toFixed(d);
+$("instructions").textContent=voting?"Only approved links enter your selection. Save before closing and use the approve command with this run. Any unreviewed links are omitted. Cost ranks candidates within this run. A lower value means stronger agreement between the two continuations.":"This is a read-only check of the extensions. A smaller uncertainty score reflects tighter predicted positions. It does not measure the probability of a correct path.";
+for(const id of ["vote","save","vkeys"])$(id).hidden=!voting;
+$("qhead").textContent=voting?"Review queue":"Extensions";
+$("subset").textContent=voting?"Longest "+list.length+" of "+data.total+" links":list.length+" shown from "+data.total+" inputs";
+const buttons=list.map((c,i)=>{
+ const btn=document.createElement("button");btn.addEventListener("click",()=>select(i));
+ btn.innerHTML='<span>#'+c.index+'</span><span class="tag"></span><span class="meta mono">'+format(c.span,1)+' vox</span>';
+ $("nav").append(btn);return btn;
+});
+function status(){
+ let n=0;
+ buttons.forEach((b,i)=>{
+   const c=list[i],v=decisions.get(c.index),t=b.querySelector(".tag");
+   n+=v===true?1:0;
+   b.classList.toggle("active",i===index);
+   if(i===index)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current");
+   t.className="tag "+(v===true?"yes":v===false?"no":"");
+   t.textContent=voting?(v===true?"Approved":v===false?"Omitted":"Open"):c.status;
+ });
+ $("progress").textContent=voting?(decisions.size+" reviewed · "+n+" approved"):"Read only";
+ $("status").textContent=buttons[index].querySelector(".tag").textContent;
+ $("save").disabled=decisions.size===0;
+ $("prev").disabled=index===0;$("next").disabled=index===list.length-1;
+ $("where").textContent=(index+1)+" / "+list.length;
+}
+function select(i){
+ index=Math.max(0,Math.min(list.length-1,i));show++;
+ const stamp=show,c=list[index];
+ status();
+ $("heading").textContent=(voting?"Link ":"Extension ")+"#"+c.index;
+ for(const k of ["compareOpt","helpCompare","evidence"])$(k).hidden=!c.forward;
+ if(c.forward)$("evidence").textContent="Fragments "+c.fragments.join(" ↔ ")+"　·　Mean separation "+format(c.mean_miss)+" vox　·　Arm error "+format(c.arm_miss)+" vox";
+ $("signals").innerHTML='<div><strong>'+format(c.span,1)+'</strong><span>'+(voting?"gap":"length")+' in voxels</span></div><div><strong>'+format(c.score)+'</strong><span>'+(voting?"cost":"uncertainty")+'</span></div><div><strong class="mono">'+c.origin.map(x=>format(x,1)).join(" · ")+'</strong><span>local XYZ center</span></div>';
+ $("depth").value=0;$("dist").textContent="0";
+ buttons[index].scrollIntoView({block:"nearest",inline:"nearest"});
+ slab=new Image();sections=new Image();slab.src=c.slices;sections.src=c.sections;
+ Promise.all([slab.decode(),sections.decode()]).then(()=>{if(stamp===show)draw()});
+}
+function draw(){
+ if(!slab.naturalWidth||!sections.naturalWidth)return;
+ const c=list[index],level=Number($("depth").value),factor=Number($("contrast").value);
+ const split=Boolean(c.forward&&$("compare").checked);
+ $("keyProposal").hidden=split;
+ $("keyForward").hidden=$("keyReverse").hidden=!split;
+ $("dist").textContent=(level>0?"+":"")+level;
+ for(const [j,k] of ["a","b"].entries()){
+  const cn=$(k),scale=4;
+  cn.width=c.w*scale;cn.height=c.h*scale;
+  const ctx=cn.getContext("2d");ctx.imageSmoothingEnabled=true;
+  ctx.filter="contrast("+factor+"%)";ctx.drawImage(slab,0,(9*j+4+level)*c.h,c.w,c.h,0,0,cn.width,cn.height);ctx.filter="none";
+  ctx.lineCap="round";ctx.lineJoin="round";
+  function path(arr,color){
+   if(!arr)return;
+   for(const outline of [true,false]){
+    let prev=null;
+    for(const q of arr){
+    const x=cn.width/2+2*scale*q[0],y=cn.height/2+2*scale*q[j+1],z=j?-q[1]:q[2];
+    if(prev){
+      const off=Math.abs(level-(z+prev.z)/2);
+      ctx.globalAlpha=off<1.5?.97:off<3?.54:.25;
+      ctx.beginPath();ctx.moveTo(prev.x,prev.y);ctx.lineTo(x,y);
+      ctx.lineWidth=scale*(outline?1.85:1.14);ctx.strokeStyle=outline?"#0a252a":color;ctx.stroke();
+    }
+     prev={x,y,z};
+    }
+   }
+   ctx.globalAlpha=1;
+  }
+  if($("overlay").checked){
+    path(c.left,"#70e9e0");path(c.right,"#70e9e0");
+    if(split){path(c.forward,"#ffc065");path(c.backward,"#ff86c6")}
+    else path(c.line,"#ffc065");
+  }
+  ctx.strokeStyle="#ffffff";ctx.lineWidth=scale*.75;ctx.beginPath();ctx.moveTo(scale*7,cn.height-scale*6);ctx.lineTo(scale*27,cn.height-scale*6);ctx.stroke();
+  ctx.fillStyle="white";ctx.font=(scale*4.8)+"px monospace";ctx.fillText("10 vox",scale*7,cn.height-scale*9);
+ }
+ const cn=$("cross");cn.width=1700;cn.height=340;
+ const ctx=cn.getContext("2d");ctx.filter="contrast("+factor+"%)";ctx.drawImage(sections,0,0,cn.width,cn.height);ctx.filter="none";
+ for(let i=0;i<5;i++){
+  ctx.fillStyle="#161d1c";ctx.fillRect(i*340-5,0,10,340);
+  if($("overlay").checked){
+    ctx.strokeStyle="#ffc065";ctx.lineWidth=3;ctx.beginPath();ctx.arc(170+i*340,170,15,0,Math.PI*2);ctx.stroke();
+  }
+ }
+}
+function vote(v){
+ if(!voting)return;
+ const id=list[index].index;
+ if(v===null)decisions.delete(id);else decisions.set(id,v);
+ status();
+ if(v!==null&&index+1<list.length)select(index+1);
+}
+$("approve").onclick=()=>vote(true);$("skip").onclick=()=>vote(false);$("clear").onclick=()=>vote(null);
+$("prev").onclick=()=>select(index-1);$("next").onclick=()=>select(index+1);
+for(const id of ["depth","contrast","overlay"])$(id).oninput=draw;
+$("compare").oninput=()=>{$("overlay").checked=true;draw()};
+$("reset").onclick=()=>{$("depth").value=0;$("contrast").value=100;$("overlay").checked=true;$("compare").checked=false;draw()};
+$("save").onclick=()=>{
+ const approve=Array.from(decisions.keys()).filter(k=>decisions.get(k)===true).sort((a,b)=>a-b);
+ const link=document.createElement("a");link.download="fiberpath-selection.json";
+ link.href=URL.createObjectURL(new Blob([JSON.stringify({plan:data.plan,approve},null,2)],{type:"application/json"}));link.click();
+ setTimeout(()=>URL.revokeObjectURL(link.href),2000);
+};
+document.addEventListener("keydown",e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.type==="range")return;
+ const k=e.key.toLowerCase();
+ if(k==="arrowright")select(index+1);if(k==="arrowleft")select(index-1);
+ if(k==="a")vote(true);if(k==="x")vote(false);
+ if(k==="o"){$("overlay").checked=!$("overlay").checked;draw()}
+ if(k==="d"&&list[index].forward){$("compare").checked=!$("compare").checked;$("compare").oninput()}
+});
+select(0);
+</script>
+</body></html>
